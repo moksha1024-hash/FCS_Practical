@@ -1,0 +1,37 @@
+PRACTICAL 9
+============================================================
+Title   : GitHub Repository and Remote Synchronisation
+Subject : Fundamentals of Computer Science (26CSE0107)
+Name    : Moksha Jain      Roll No: 2610991024      Group: G10
+University: Chitkara University, Punjab
+
+AIM
+---
+To create and manage a GitHub repository and to synchronise a local repository with a remote repository using basic Git commands.
+
+REQUIREMENTS
+------------
+Ubuntu Linux, Git, a GitHub account, a Personal Access Token or SSH key for authentication, and an internet connection.
+
+THEORY / RELEVANT DETAILS
+-------------------------
+GitHub is a web service that hosts remote Git repositories. A local repository
+is linked to it with a remote name, usually origin. git push uploads local
+commits, git clone downloads a full copy of a remote repository, git fetch
+downloads new commits without merging them and git pull fetches and merges
+them into the current branch. GitHub asks for an SSH key or a Personal Access
+Token (PAT) for push over HTTPS, a normal password does not work.
+
+FILES IN THIS FOLDER
+--------------------
+Practical_9_commands.sh   : all commands used in this practical  ->  bash Practical_9_commands.sh
+Practical_9_Aim.txt      : this file
+
+RESULT
+------
+A remote repository was linked to a local repository. Changes were pushed, a
+copy of the repository was cloned and the changes made in the copy were pulled
+back, so both repositories were synchronised.
+
+NOTE: Procedure, output and screenshots of this practical are in the PDF
+      Practical_File_FCS_Moksha_Jain_2610991024.pdf in the root folder.

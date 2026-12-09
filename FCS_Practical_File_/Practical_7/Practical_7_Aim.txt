@@ -1,0 +1,37 @@
+PRACTICAL 7
+============================================================
+Title   : Basic Git Operations
+Subject : Fundamentals of Computer Science (26CSE0107)
+Name    : Moksha Jain      Roll No: 2610991024      Group: G10
+University: Chitkara University, Punjab
+
+AIM
+---
+To understand the basic idea of version control and to perform the Git operations of creating a repository, staging, committing and viewing the commit history.
+
+REQUIREMENTS
+------------
+Ubuntu Linux, Git and the terminal.
+
+THEORY / RELEVANT DETAILS
+-------------------------
+Version control records the changes made to files so that older versions can
+be seen or restored. Git is a distributed version control system, so every
+user has a full copy of the history on his own machine. A file in Git is
+always in one of three places: the working directory (edited but not tracked
+for commit), the staging area (marked for the next commit) and the local
+repository (saved as a commit).
+
+FILES IN THIS FOLDER
+--------------------
+Practical_7_commands.sh   : all commands used in this practical  ->  bash Practical_7_commands.sh
+Practical_7_Aim.txt      : this file
+
+RESULT
+------
+A Git repository was created, files were staged and committed, a change was
+checked with git diff and the history was viewed with git log in different
+formats.
+
+NOTE: Procedure, output and screenshots of this practical are in the PDF
+      Practical_File_FCS_Moksha_Jain_2610991024.pdf in the root folder.

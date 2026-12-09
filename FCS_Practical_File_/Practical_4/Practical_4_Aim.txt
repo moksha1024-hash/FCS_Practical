@@ -1,0 +1,36 @@
+PRACTICAL 4
+============================================================
+Title   : Basic and User Status Commands
+Subject : Fundamentals of Computer Science (26CSE0107)
+Name    : Moksha Jain      Roll No: 2610991024      Group: G10
+University: Chitkara University, Punjab
+
+AIM
+---
+To execute the basic and user status commands su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot and clear with their options.
+
+REQUIREMENTS
+------------
+Ubuntu Linux and the terminal.
+
+THEORY / RELEVANT DETAILS
+-------------------------
+These commands show who is logged in, which privileges a user has and how the
+system is doing. A normal user can switch to another account with su or run a
+single command as the administrator with sudo. Other commands report the
+kernel version, running time, memory and the date, and some give built-in
+help.
+
+FILES IN THIS FOLDER
+--------------------
+Practical_4_commands.sh   : all commands used in this practical  ->  bash Practical_4_commands.sh
+Practical_4_Aim.txt      : this file
+
+RESULT
+------
+The user status and system information commands were executed and their output
+was studied. The commands su, sudo, cal, man, history, clear and reboot were
+studied with their options.
+
+NOTE: Procedure, output and screenshots of this practical are in the PDF
+      Practical_File_FCS_Moksha_Jain_2610991024.pdf in the root folder.

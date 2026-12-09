@@ -1,0 +1,41 @@
+PRACTICAL 5
+============================================================
+Title   : Process Creation using fork(), exec() and wait()
+Subject : Fundamentals of Computer Science (26CSE0107)
+Name    : Moksha Jain      Roll No: 2610991024      Group: G10
+University: Chitkara University, Punjab
+
+AIM
+---
+To write C programs that create and manage processes with the system calls fork(), exec() and wait(), and to study the parent child relationship and the life cycle of a process.
+
+REQUIREMENTS
+------------
+Ubuntu Linux, GCC compiler and the terminal.
+
+THEORY / RELEVANT DETAILS
+-------------------------
+fork() creates a new process by copying the calling process. It returns 0 in
+the child, the child’s PID in the parent and a negative value if it fails.
+exec() replaces the memory image of the calling process with a new program,
+and the process keeps its PID. The exec family has functions such as execl,
+execlp and execvp. wait() makes the parent sleep until a child ends and gives
+the exit status of that child, which prevents zombie processes. If the parent
+ends first, the child is adopted by the init process and its PPID becomes 1.
+
+FILES IN THIS FOLDER
+--------------------
+Practical_5.c             : fork()  ->  gcc -Wall Practical_5.c -o fork_demo && ./fork_demo
+Practical_5_exec.c        : exec()  ->  gcc -Wall Practical_5_exec.c -o exec_demo && ./exec_demo
+Practical_5_wait.c        : wait()  ->  gcc -Wall Practical_5_wait.c -o wait_demo && ./wait_demo
+Practical_5_Aim.txt      : this file
+
+RESULT
+------
+Child processes were created with fork(), a process image was replaced with
+execlp() and the parent was synchronised with the child using wait(). The PID
+and PPID values showed the parent child relationship, and the exit status of
+the child was read by the parent.
+
+NOTE: Procedure, output and screenshots of this practical are in the PDF
+      Practical_File_FCS_Moksha_Jain_2610991024.pdf in the root folder.

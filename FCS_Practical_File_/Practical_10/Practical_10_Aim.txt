@@ -1,0 +1,42 @@
+PRACTICAL 10
+============================================================
+Title   : Cloud Service Models: IaaS, PaaS and SaaS
+Subject : Fundamentals of Computer Science (26CSE0107)
+Name    : Moksha Jain      Roll No: 2610991024      Group: G10
+University: Chitkara University, Punjab
+
+AIM
+---
+To understand the basic concepts of the cloud computing service models IaaS, PaaS and SaaS, and to perform a simple cloud based practical activity.
+
+REQUIREMENTS
+------------
+Computer or laptop, internet connection, web browser and a Google account.
+
+THEORY / RELEVANT DETAILS
+-------------------------
+IaaS (Infrastructure as a Service) gives basic computing resources such as
+virtual machines, storage and networks over the Internet. Examples are Google
+Compute Engine and Amazon EC2. In short, IaaS is renting a computer or server
+from the cloud. PaaS (Platform as a Service) gives a ready platform to develop
+and deploy applications. The provider looks after the servers, the operating
+system and the infrastructure. Examples are Google App Engine and Microsoft
+Azure App Service. In short, PaaS is developing and running an application
+without managing the server. SaaS (Software as a Service) gives complete
+software that is used through the Internet, without installing it. Examples
+are Gmail, Google Docs and Microsoft 365. In short, SaaS is using software
+online.
+
+FILES IN THIS FOLDER
+--------------------
+Practical_10_commands.sh   : all commands used in this practical  ->  bash Practical_10_commands.sh
+Practical_10_Aim.txt      : this file
+
+RESULT
+------
+The service models IaaS, PaaS and SaaS were studied. IaaS was shown by
+creating a cloud virtual machine, and PaaS and SaaS were understood through an
+application platform and an online software service.
+
+NOTE: Procedure, output and screenshots of this practical are in the PDF
+      Practical_File_FCS_Moksha_Jain_2610991024.pdf in the root folder.

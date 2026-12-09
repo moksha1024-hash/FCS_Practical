@@ -1,0 +1,37 @@
+PRACTICAL 12
+============================================================
+Title   : Virtualization using Oracle VirtualBox
+Subject : Fundamentals of Computer Science (26CSE0107)
+Name    : Moksha Jain      Roll No: 2610991024      Group: G10
+University: Chitkara University, Punjab
+
+AIM
+---
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+REQUIREMENTS
+------------
+Computer or laptop, Oracle VirtualBox, Ubuntu Linux ISO file, minimum 4 GB RAM and an internet connection.
+
+THEORY / RELEVANT DETAILS
+-------------------------
+Virtualization lets one physical computer run several virtual computers,
+called virtual machines (VMs). A VM behaves like a real computer and has its
+own operating system, CPU share, RAM, storage and network connection.
+VirtualBox is software that creates and runs such VMs on a physical computer.
+The layers are: physical computer, then VirtualBox, then the virtual machine,
+then Ubuntu Linux running inside the VM.
+
+FILES IN THIS FOLDER
+--------------------
+Practical_12_commands.sh   : all commands used in this practical  ->  bash Practical_12_commands.sh
+Practical_12_Aim.txt      : this file
+
+RESULT
+------
+A virtual machine named Ubuntu-Lab was created using VirtualBox. Ubuntu Linux
+was installed on it and basic Linux operations were performed inside the VM,
+so the concept of virtualization was demonstrated.
+
+NOTE: Procedure, output and screenshots of this practical are in the PDF
+      Practical_File_FCS_Moksha_Jain_2610991024.pdf in the root folder.

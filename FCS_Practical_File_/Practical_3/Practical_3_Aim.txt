@@ -1,0 +1,36 @@
+PRACTICAL 3
+============================================================
+Title   : Directory Oriented Commands: pwd, cd, mkdir and rmdir
+Subject : Fundamentals of Computer Science (26CSE0107)
+Name    : Moksha Jain      Roll No: 2610991024      Group: G10
+University: Chitkara University, Punjab
+
+AIM
+---
+To execute the directory commands pwd, cd, mkdir and rmdir along with their options.
+
+REQUIREMENTS
+------------
+Ubuntu Linux and the terminal.
+
+THEORY / RELEVANT DETAILS
+-------------------------
+Directory commands are used to find the current location, move between
+directories and create or delete them. rmdir works only on empty directories,
+so it is safer than rm -r. A symbolic link is a shortcut to another directory,
+and pwd can show either the link path or the real path.
+
+FILES IN THIS FOLDER
+--------------------
+Practical_3_commands.sh   : all commands used in this practical  ->  bash Practical_3_commands.sh
+Practical_3_Aim.txt      : this file
+
+RESULT
+------
+The commands pwd, cd, mkdir and rmdir were executed with their options. Nested
+directories were created with the required permissions, the difference between
+logical and physical paths was seen, and empty directories were removed
+safely.
+
+NOTE: Procedure, output and screenshots of this practical are in the PDF
+      Practical_File_FCS_Moksha_Jain_2610991024.pdf in the root folder.

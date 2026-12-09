@@ -1,0 +1,36 @@
+PRACTICAL 2
+============================================================
+Title   : Basic Linux Commands: Navigation, File Manipulation and Viewing
+Subject : Fundamentals of Computer Science (26CSE0107)
+Name    : Moksha Jain      Roll No: 2610991024      Group: G10
+University: Chitkara University, Punjab
+
+AIM
+---
+To use the basic Linux commands for moving around directories, copying, moving and removing files, viewing file contents and finding where a command is stored.
+
+REQUIREMENTS
+------------
+Ubuntu Linux (virtual machine or laptop) and the terminal.
+
+THEORY / RELEVANT DETAILS
+-------------------------
+The Linux file system is a tree that starts at the root directory /. In the
+terminal the shell (bash) reads a command and runs it. ls and cd are used to
+look around and move between directories. cp, mv and rm copy, move and delete
+files. cat and less show the content of a file, and whereis and whatis give
+details about a command.
+
+FILES IN THIS FOLDER
+--------------------
+Practical_2_commands.sh   : all commands used in this practical  ->  bash Practical_2_commands.sh
+Practical_2_Aim.txt      : this file
+
+RESULT
+------
+Navigation, file handling and file viewing commands were executed in the
+terminal and their options were studied. Files were created, copied, renamed
+and removed, and the location of a command was found with whereis.
+
+NOTE: Procedure, output and screenshots of this practical are in the PDF
+      Practical_File_FCS_Moksha_Jain_2610991024.pdf in the root folder.

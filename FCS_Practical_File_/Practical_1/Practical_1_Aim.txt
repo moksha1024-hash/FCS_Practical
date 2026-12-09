@@ -1,0 +1,43 @@
+PRACTICAL 1
+============================================================
+Title   : Linux Installation, GCC Compiler, Time Stamping and Makefile
+Subject : Fundamentals of Computer Science (26CSE0107)
+Name    : Moksha Jain      Roll No: 2610991024      Group: G10
+University: Chitkara University, Punjab
+
+AIM
+---
+To install Linux on a VirtualBox virtual machine, and to compile and run C programs with GCC, check file time stamps and automate the build with a makefile.
+
+REQUIREMENTS
+------------
+HP Victus laptop with at least 8 GB RAM, Oracle VirtualBox, Ubuntu ISO file, GCC, make, terminal and an internet connection.
+
+THEORY / RELEVANT DETAILS
+-------------------------
+Linux is a Unix-like, open source kernel started by Linus Torvalds in 1991. It
+is released under the GNU General Public License, so anyone can read, change
+and share the source code. Ubuntu, Debian and Fedora are distributions built
+around this kernel. GCC (GNU Compiler Collection) is a free compiler suite for
+C, C++, Fortran, Ada and other languages. A C program goes through four
+stages: preprocessing (.i file), compilation to assembly (.s file), assembly
+to object code (.o file) and linking into an executable. make is a build tool
+that reads a file named Makefile. It compares time stamps of files and
+rebuilds only the parts whose source has changed.
+
+FILES IN THIS FOLDER
+--------------------
+Practical_1.c            : hello program   ->  gcc Practical_1.c -o hello && ./hello
+makefile_demo/            : main.c, add.c, sub.c, mul.c, calc.h, Makefile  ->  cd makefile_demo && make
+Practical_1_commands.sh   : GCC stages, stat/touch time stamps and make commands
+Practical_1_Aim.txt      : this file
+
+RESULT
+------
+Ubuntu was installed on a VirtualBox virtual machine and GCC was set up. A C
+program was compiled and run, the four compilation stages were checked, time
+stamps were read and changed using stat and touch, and a makefile was used to
+build the program automatically.
+
+NOTE: Procedure, output and screenshots of this practical are in the PDF
+      Practical_File_FCS_Moksha_Jain_2610991024.pdf in the root folder.

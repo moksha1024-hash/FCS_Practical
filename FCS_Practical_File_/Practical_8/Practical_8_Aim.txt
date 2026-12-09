@@ -1,0 +1,35 @@
+PRACTICAL 8
+============================================================
+Title   : Basic Linux Command Line Operations
+Subject : Fundamentals of Computer Science (26CSE0107)
+Name    : Moksha Jain      Roll No: 2610991024      Group: G10
+University: Chitkara University, Punjab
+
+AIM
+---
+To learn the basic Linux command line operations for file management, directory navigation, file viewing and getting help about commands.
+
+REQUIREMENTS
+------------
+Ubuntu Linux and the terminal.
+
+THEORY / RELEVANT DETAILS
+-------------------------
+The command line interface is the main way of working on a Linux server. The
+same small set of commands is used for moving between directories (pwd, ls,
+cd), making and changing files (touch, mkdir, cp, mv, rm, rmdir), reading
+files (cat, less, head, tail) and reading documentation (man, whatis, --
+help).
+
+FILES IN THIS FOLDER
+--------------------
+Practical_8_commands.sh   : all commands used in this practical  ->  bash Practical_8_commands.sh
+Practical_8_Aim.txt      : this file
+
+RESULT
+------
+Basic command line operations for navigation, file and directory management,
+file viewing and help were performed successfully on Linux.
+
+NOTE: Procedure, output and screenshots of this practical are in the PDF
+      Practical_File_FCS_Moksha_Jain_2610991024.pdf in the root folder.

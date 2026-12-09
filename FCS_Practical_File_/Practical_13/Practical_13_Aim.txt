@@ -1,0 +1,33 @@
+PRACTICAL 13
+============================================================
+Title   : System Performance Monitoring in Linux
+Subject : Fundamentals of Computer Science (26CSE0107)
+Name    : Moksha Jain      Roll No: 2610991024      Group: G10
+University: Chitkara University, Punjab
+
+AIM
+---
+To analyse the performance of a computer system by monitoring CPU utilisation, memory usage, disk activity and running processes with the Linux commands top, htop, vmstat, iostat and free.
+
+REQUIREMENTS
+------------
+Computer or laptop (or an Ubuntu virtual machine), Ubuntu Linux and the terminal.
+
+THEORY / RELEVANT DETAILS
+-------------------------
+Linux has several commands that show how busy the system is. They are listed
+below.
+
+FILES IN THIS FOLDER
+--------------------
+Practical_13_commands.sh   : all commands used in this practical  ->  bash Practical_13_commands.sh
+Practical_13_Aim.txt      : this file
+
+RESULT
+------
+The performance of the Linux system was analysed by monitoring CPU
+utilisation, memory usage, disk activity and running processes with the
+commands top, htop, vmstat, iostat and free.
+
+NOTE: Procedure, output and screenshots of this practical are in the PDF
+      Practical_File_FCS_Moksha_Jain_2610991024.pdf in the root folder.

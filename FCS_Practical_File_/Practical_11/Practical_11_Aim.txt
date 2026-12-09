@@ -1,0 +1,44 @@
+PRACTICAL 11
+============================================================
+Title   : Cloud Based Virtual Machine and Basic Linux Operations
+Subject : Fundamentals of Computer Science (26CSE0107)
+Name    : Moksha Jain      Roll No: 2610991024      Group: G10
+University: Chitkara University, Punjab
+
+AIM
+---
+To create and configure a cloud based virtual machine and perform basic Linux operations on it.
+
+REQUIREMENTS
+------------
+Computer or laptop, internet connection, web browser and an authorised Google Cloud account.
+
+THEORY / RELEVANT DETAILS
+-------------------------
+A virtual machine (VM) is a software based computer that runs on a physical
+machine or on cloud infrastructure. A cloud based VM is hosted on a cloud
+platform and is used through the Internet. In this practical an Ubuntu Linux
+VM is created with Google Cloud Compute Engine.
+
+FILES IN THIS FOLDER
+--------------------
+Practical_11_commands.sh   : all commands used in this practical  ->  bash Practical_11_commands.sh
+Practical_11_Aim.txt      : this file
+
+RESULT
+------
+| | --- | --- | --- | --- | | 1 | Current directory | pwd | /home/moksha | | 2
+| List files | ls | Desktop  Documents  Downloads | | 3 | Create directory |
+mkdir cloudlab | Directory cloudlab created | | 4 | Change directory | cd
+cloudlab | Moved into cloudlab | | 5 | Create file | echo | test.txt created |
+| 6 | Display file | cat test.txt | Cloud Computing Lab | | 7 | Current user |
+whoami | moksha | | 8 | Memory | free -h | Total 3.9Gi, used 293Mi, available
+3.6Gi | | --- | --- | --- | --- | | 9 | Disk space | df -h / | /dev/vda: size
+252G, 40% used | | 10 | Linux information | uname -a | Linux 6.18.44-fc-v1252
+x86_64 | 6. Result A cloud based Ubuntu Linux virtual machine was created and
+configured. Basic Linux operations such as creating directories and files,
+displaying files, checking memory and disk space and viewing system
+information were performed on it.
+
+NOTE: Procedure, output and screenshots of this practical are in the PDF
+      Practical_File_FCS_Moksha_Jain_2610991024.pdf in the root folder.
